@@ -1,1 +1,5 @@
-{ "version": "0.10", "url": "", "notes": "" }
+{
+  "version": "0.107",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.107/IEORA_Setup_0.107.exe",
+  "notes": "업데이트 후 구독 연결이 풀리던 문제를 고쳤어요. 진행 중인 작업을 마치고 받은 설치 파일을 열어 주세요. Windows 서명이 없는 베타입니다. 나중에 설치해도 돼요."
+}
