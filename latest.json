@@ -1,11 +1,11 @@
 {
-  "version": "0.119",
-  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.119/IEORA_Setup_0.119.exe",
-  "notes": "이번 0.119는 직접 선택해 설치해 주세요. 이후부터 IEORA를 5분간 쓰지 않으면 자동 업데이트를 준비합니다. 작업 중이거나 초안이 있으면 기다리고 안내 중에 다시 사용하면 미룹니다. 설정의 일반에서 끌 수 있어요. 설치 전에 Word 수정안과 번역을 보관해 주세요. Windows 게시자 미서명 베타입니다.",
+  "version": "0.122",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.122/IEORA_Setup_0.122.exe",
+  "notes": "Claude와 Gemini도 연결할 때 필요한 공식 프로그램을 자동으로 내려받아 검증하고 설치합니다. 로그인이 필요하면 브라우저에서 승인해 주세요. 설치 전 Word 수정안과 필요한 번역을 저장해 주세요. Windows 게시자 미서명 베타입니다.",
   "installer": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.119/IEORA_Setup_0.119.exe",
-    "size": 114595545,
-    "sha256": "8d2bdbdb39ffd115a57889be9477b57fa0b45090868acc384d382cdb2fb5e72e",
-    "signature": "tNKFYRT53qbvUxpttAM9DsjBu/5xNQg2cUOy7ExtLJJXbrOUE893oj1DyOIvcXNksWWphMk6TJ1auU1mSuwpDA=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.122/IEORA_Setup_0.122.exe",
+    "size": 114601175,
+    "sha256": "72618d1f0a9a8e49e21c4e47b6e7322dd18025ae50c62d76bf9b6f85fb28dbe7",
+    "signature": "+akRLe1vhnRs6l5tLwc94dPqjsiXWe6xvku0+YnxJ43DVx8jFYGNx5ghEzu19d0zGxaNQEV2njXSyFdKZGDKDA=="
   }
 }
