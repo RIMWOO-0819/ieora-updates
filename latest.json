@@ -1,11 +1,11 @@
 {
-  "version": "0.113",
-  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.113/IEORA_Setup_0.113.exe",
-  "notes": "자료 정리 중 대화 전송 오류를 줄이고 전송 실패 시 빈 대화가 반복해서 생기는 문제를 고쳤습니다. Windows 게시자 미서명 베타입니다.",
+  "version": "0.114",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.114/IEORA_Setup_0.114.exe",
+  "notes": "자료 정리 중 전송 오류와 빈 대화 중복을 고쳤습니다. 업데이트 버튼을 항상 표시하며 새 버전 신호를 받으면 바로 확인합니다. 보유한 논문 PDF를 먼저 찾습니다. Windows 게시자 미서명 베타입니다.",
   "installer": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.113/IEORA_Setup_0.113.exe",
-    "size": 114526131,
-    "sha256": "38806826f43faa6c3ba4c45702f82aa9495c53764f2bd228cacd21a2c7869723",
-    "signature": "znCwSU5kxL4ha3GN61cz55VaC0cGmNlRSW2lPMx6OwvfPC7d2f+sijQUW73kO1PN6xzXfVL0bYq6BUlr6J5cAQ=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.114/IEORA_Setup_0.114.exe",
+    "size": 114537015,
+    "sha256": "7e143992ad0d291d917347ae1f08e0d57955f2032f98b990529bbc3ac3759380",
+    "signature": "TZLWpqz7/QUW5kAmy8XD6SlWN1K8kNiCRkqJyKc2O9tcpWK7bgjJMfyILzSvaooXJZNsdUjTJgBEkROb0nxODw=="
   }
 }
