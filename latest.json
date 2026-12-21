@@ -1,11 +1,11 @@
 {
-  "version": "0.116",
-  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.116/IEORA_Setup_0.116.exe",
-  "notes": "새 폴더는 기본으로 PC에서 검색을 준비합니다. 인계 원문 보관과 재시도, 지도 복귀와 대시보드 속도, Word 인쇄 지면과 쪽 전환, 논문 전체 보기와 반반 읽기, 근거 쪽수와 그림 이동을 개선했어요. 편집 중인 Word 문서는 설치 전 내보내 주세요. Windows 게시자 미서명 베타입니다.",
+  "version": "0.118",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.118/IEORA_Setup_0.118.exe",
+  "notes": "Word 한영 번역 편집에서 지면의 문단을 직접 고치면 반대쪽 번역에도 반영됩니다. 연속 스크롤과 오른쪽 AI 대화를 추가하고 문단 서식과 표 번역을 개선했어요. 설치 전에 수정안을 내보내고 번역과 대화는 따로 보관해 주세요. Windows 게시자 미서명 베타입니다.",
   "installer": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.116/IEORA_Setup_0.116.exe",
-    "size": 114578869,
-    "sha256": "ab0ae8d7d2eaed2b70e7a7fda7b91668003738760cef42d2e89042679234e11a",
-    "signature": "3Ip+V7kW6XCEWVzta8MXyDUjeuIfnC+T8UNgqsCSh4EHczIxj1HPUszpUQDKv7XqfLNLFgVF16+YQt6XpgYOCw=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.118/IEORA_Setup_0.118.exe",
+    "size": 114599572,
+    "sha256": "fa3bd1295df11177f032a27221074f4a3cb80b4f3b123895a0adf06698267412",
+    "signature": "4QhdEv6DAQrp0QovmRmaYyyGxqVbBAHp1LAv2/M7owwtBEsadL/0pbR4sjhcm2rHnzhuOMALm+WGOvRG0uyrAA=="
   }
 }
