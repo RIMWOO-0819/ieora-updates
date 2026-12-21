@@ -1,11 +1,11 @@
 {
-  "version": "0.112",
-  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.112/IEORA_Setup_0.112.exe",
-  "notes": "논문 번역에서 원문 글자 크기와 위치, 표와 수식을 더 잘 유지합니다. ChatGPT 연결 시 Codex가 없으면 자동 설치합니다. Windows 게시자 미서명 베타입니다.",
+  "version": "0.113",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.113/IEORA_Setup_0.113.exe",
+  "notes": "자료 정리 중 대화 전송 오류를 줄이고 전송 실패 시 빈 대화가 반복해서 생기는 문제를 고쳤습니다. Windows 게시자 미서명 베타입니다.",
   "installer": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.112/IEORA_Setup_0.112.exe",
-    "size": 114525402,
-    "sha256": "a264e66fac2a0de42303ce5216cae445a65a4382d1786a53f43e3c79d3acba31",
-    "signature": "MKTILS1v9d3x/SYAnceeQ+GPo4kMCNvqy9/S0juHYf/Rp4Krv2yNLDcNuvKWjA9T+b5NYnZloab0I9sWQbEKAw=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.113/IEORA_Setup_0.113.exe",
+    "size": 114526131,
+    "sha256": "38806826f43faa6c3ba4c45702f82aa9495c53764f2bd228cacd21a2c7869723",
+    "signature": "znCwSU5kxL4ha3GN61cz55VaC0cGmNlRSW2lPMx6OwvfPC7d2f+sijQUW73kO1PN6xzXfVL0bYq6BUlr6J5cAQ=="
   }
 }
