@@ -1,11 +1,5 @@
 {
-  "version": "0.108",
-  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.108/IEORA_Setup_0.108.exe",
-  "notes": "업데이트 다운로드 오류와 진행률 표시를 고쳤어요. 기존 자료와 구독을 유지합니다. 0.106·0.107은 설치 파일을 받아 실행해 주세요.",
-  "installer": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.108/IEORA_Setup_0.108.exe",
-    "size": 114515420,
-    "sha256": "1c8c3fca27351329193e55efa977b60de600db355b1db13f2c2186c263340c29",
-    "signature": "/OlH9Dix6Dtasi3BbtZyy/iiErLsOuDOS9fBERepvHcl67AfkS9aNUSf7HMh4KneN2RrBs32l3RLmDelMUmJBw=="
-  }
+  "version": "0.107",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.107/IEORA_Setup_0.107.exe",
+  "notes": "업데이트 후 구독 연결이 풀리던 문제를 고쳤어요. 진행 중인 작업을 마치고 받은 설치 파일을 열어 주세요. Windows 서명이 없는 베타입니다. 나중에 설치해도 돼요."
 }
