@@ -1,11 +1,17 @@
 {
-  "version": "0.123",
-  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.123/IEORA_Setup_0.123.exe",
-  "notes": "Word 지면 대기에 회전 표시를 추가했어요. 스캔 PDF 여러 쪽 읽기와 이어 읽기를 고치고 파일 첨부를 200MB까지 늘렸어요. 이미지 속 숫자는 원문과 대조해 주세요. Windows 게시자 미서명 베타입니다.",
+  "version": "0.124",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.124/IEORA_Setup_0.124.exe",
+  "notes": "맥(M1 이후)용 앱이 나왔어요. Windows와 같은 기능을 써요. 약관에 맥과 업데이트 설명을 더해서, 새 버전을 처음 열 때 동의 화면이 한 번 나와요. 기록과 자료는 그대로예요. Windows 게시자 미서명 베타입니다.",
   "installer": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.123/IEORA_Setup_0.123.exe",
-    "size": 114601051,
-    "sha256": "35e4491982fad34088bf7c3e1a3b32bd0dade721fa243d3b83a0a17a7bf087aa",
-    "signature": "iGHzOOihGSiTxZ9WIkVAXUs8GEK1VDXzTlXdzHt8Poj5GkA5CACskRaWvn7iX1W5pnKvFkeDRnWrnz2R7yeGBA=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.124/IEORA_Setup_0.124.exe",
+    "size": 114460849,
+    "sha256": "bd5692cc0f25bd8149684e422594a87947acc315b1b5a0c0a5e8eed14f2b744f",
+    "signature": "QMNuyLM7n+88+lZupSrWW6O+iq1Auth+DkIZz3DQ8Q+8n3Glnx9sEl0DLYmXOqBMTv966L4ZfVpJ6xUS13BUCg=="
+  },
+  "mac": {
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.124/IEORA_Mac_0.124_arm64.zip",
+    "size": 183328792,
+    "sha256": "56616888ace4d9244a62f3a5de260e5e24cf87e859abd806bf1e1bade2fd8741",
+    "signature": "oRpFku/B1+Aa//NUPv8TcYjb+Kmrj5JnOJRXJDtUFn8xelliViYIajqtsJfz8DL3cRvTd/GmrxJVyTcjI5X7Bw=="
   }
 }
