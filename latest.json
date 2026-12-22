@@ -1,11 +1,11 @@
 {
-  "version": "0.122",
-  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.122/IEORA_Setup_0.122.exe",
-  "notes": "Claude와 Gemini도 연결할 때 필요한 공식 프로그램을 자동으로 내려받아 검증하고 설치합니다. 로그인이 필요하면 브라우저에서 승인해 주세요. 설치 전 Word 수정안과 필요한 번역을 저장해 주세요. Windows 게시자 미서명 베타입니다.",
+  "version": "0.123",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.123/IEORA_Setup_0.123.exe",
+  "notes": "Word 지면 대기에 회전 표시를 추가했어요. 스캔 PDF 여러 쪽 읽기와 이어 읽기를 고치고 파일 첨부를 200MB까지 늘렸어요. 이미지 속 숫자는 원문과 대조해 주세요. Windows 게시자 미서명 베타입니다.",
   "installer": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.122/IEORA_Setup_0.122.exe",
-    "size": 114601175,
-    "sha256": "72618d1f0a9a8e49e21c4e47b6e7322dd18025ae50c62d76bf9b6f85fb28dbe7",
-    "signature": "+akRLe1vhnRs6l5tLwc94dPqjsiXWe6xvku0+YnxJ43DVx8jFYGNx5ghEzu19d0zGxaNQEV2njXSyFdKZGDKDA=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.123/IEORA_Setup_0.123.exe",
+    "size": 114601051,
+    "sha256": "35e4491982fad34088bf7c3e1a3b32bd0dade721fa243d3b83a0a17a7bf087aa",
+    "signature": "iGHzOOihGSiTxZ9WIkVAXUs8GEK1VDXzTlXdzHt8Poj5GkA5CACskRaWvn7iX1W5pnKvFkeDRnWrnz2R7yeGBA=="
   }
 }
