@@ -1,17 +1,17 @@
 {
-  "version": "0.126",
-  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.126/IEORA_Setup_0.126.exe",
-  "notes": "답하는 중에 창을 닫아도 답을 마친 뒤 꺼져요. Google Drive로 다른 PC에서 이어 쓸 수 있어요. 처리방침에 이 설명을 더해 동의 화면이 한 번 나와요. 동의하면 바로, 그 밖에는 1월 2일부터 적용돼요. 창이 새로 바뀌어 Google 로그인을 한 번 더 해요. Windows 게시자 미서명 베타입니다.",
+  "version": "0.127",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.127/IEORA_Setup_0.127.exe",
+  "notes": "실험 조건이 지난번과 달라지면 이름 없이 적은 발현 온도도 바꾼 이유를 물어봐요. 이미 답한 것은 다시 묻지 않아요. 달력에서 날짜를 끌어 고르면 주간보고나 랩미팅 PPT를 만들 수 있다는 안내가 생겼어요. 주간보고 머리글이 한국어로 바뀌었어요. Windows 게시자 미서명 베타입니다.",
   "installer": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.126/IEORA_Setup_0.126.exe",
-    "size": 238101342,
-    "sha256": "d8e21472f6126cfd94e331ab4b45530b448610e7f5e8f9a88a3d540f4fa2373f",
-    "signature": "gXPH0ccR7EOGu/DkjQRUySI4FEMnC85ZcoGNO29DUsXy22re3WLBf9iEJj8zOk3RsTDdcvpO5gIWuQ2xOtUBBA=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.127/IEORA_Setup_0.127.exe",
+    "size": 238117082,
+    "sha256": "7856dd3379e4fb94a2ac1948fd7330541aea751575da700317ea244c7553c430",
+    "signature": "IuI5XxK8htxPyzbCK2MSZWCfthhPk9kpWk5gEG8wIsD1+sSnzqRWj5ocRCj9qU31V8OYNyDOe8VRtZQWsyPeCw=="
   },
   "mac": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.126/IEORA_Mac_0.126_arm64.zip",
-    "size": 323116193,
-    "sha256": "723a4b345e1fbf2b6e225b69dc16c7d39f3223bd094907ee1916d276ba2c7b98",
-    "signature": "iPP3yb816aBAK4tvVwKlVGB5PlKiaVZfgmZzc7PZJ3T5+5iAdTNPpXAZOgTRMzOiLGOEAQy8OoB+Xf78V6EvDg=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.127/IEORA_Mac_0.127_arm64.zip",
+    "size": 323114798,
+    "sha256": "2f5086d1d6702a3a2fc80ec8777e643955633e1f297ba1a2728a5059454e7670",
+    "signature": "NYR5+mnn5uqNpsGrQ1D/eic/+HHU/2CFpYKI/JP9qs1MAIqecuiJu4t02xbhdWQwnrvERvCN0XY8Sl5LH5lVBQ=="
   }
 }
