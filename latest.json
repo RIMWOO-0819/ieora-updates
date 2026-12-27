@@ -1,17 +1,17 @@
 {
-  "version": "0.127",
-  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.127/IEORA_Setup_0.127.exe",
-  "notes": "실험 조건이 지난번과 달라지면 이름 없이 적은 발현 온도도 바꾼 이유를 물어봐요. 이미 답한 것은 다시 묻지 않아요. 달력에서 날짜를 끌어 고르면 주간보고나 랩미팅 PPT를 만들 수 있다는 안내가 생겼어요. 주간보고 머리글이 한국어로 바뀌었어요. Windows 게시자 미서명 베타입니다.",
+  "version": "0.128",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.128/IEORA_Setup_0.128.exe",
+  "notes": "업데이트한 뒤 처음 켤 때 오래 걸리면 옛 버전으로 되돌아가던 문제를 고쳤어요. 처음 한 번은 1~2분 걸릴 수 있으니 끄지 말고 기다려 주세요. 저장된 기록은 그대로예요. Windows 게시자 미서명 베타입니다.",
   "installer": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.127/IEORA_Setup_0.127.exe",
-    "size": 238117082,
-    "sha256": "7856dd3379e4fb94a2ac1948fd7330541aea751575da700317ea244c7553c430",
-    "signature": "IuI5XxK8htxPyzbCK2MSZWCfthhPk9kpWk5gEG8wIsD1+sSnzqRWj5ocRCj9qU31V8OYNyDOe8VRtZQWsyPeCw=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.128/IEORA_Setup_0.128.exe",
+    "size": 238115043,
+    "sha256": "b236e54f9b04806ffa49bdea47800f316416e28a7e6c25f2045a6d007f416053",
+    "signature": "G4xAmtZotLk1v9GD0ZWuBDkACT5celImxHt6He6jPKuUD3lR1N+qTRxZPzFWPN0ajFFlCEj8ZWaxMphvgpAbBg=="
   },
   "mac": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.127/IEORA_Mac_0.127_arm64.zip",
-    "size": 323114798,
-    "sha256": "2f5086d1d6702a3a2fc80ec8777e643955633e1f297ba1a2728a5059454e7670",
-    "signature": "NYR5+mnn5uqNpsGrQ1D/eic/+HHU/2CFpYKI/JP9qs1MAIqecuiJu4t02xbhdWQwnrvERvCN0XY8Sl5LH5lVBQ=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.128/IEORA_Mac_0.128_arm64.zip",
+    "size": 323115653,
+    "sha256": "44a79df35c3e2d6e5293901516662e56ad1256b174d6dee932ca67f4389672ce",
+    "signature": "vRaSYiyD31IcKYfIo+vK+hMsLarFyT4ntlkk4osRCuWXPMcVCbaydcm44wL3X9I3mzgE3QqijrfJALWNFe/wDg=="
   }
 }
