@@ -1,17 +1,17 @@
 {
-  "version": "0.128",
-  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.128/IEORA_Setup_0.128.exe",
-  "notes": "업데이트한 뒤 처음 켤 때 오래 걸리면 옛 버전으로 되돌아가던 문제를 고쳤어요. 처음 한 번은 1~2분 걸릴 수 있으니 끄지 말고 기다려 주세요. 저장된 기록은 그대로예요. Windows 게시자 미서명 베타입니다.",
+  "version": "0.129",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.129/IEORA_Setup_0.129.exe",
+  "notes": "기록 저장과 자료 정리 때 AI는 읽기만 하고, 저장은 IEORA가 확인한 뒤에 해요. 취소해도 그 사이 내가 고친 파일은 남아요. 발표자료에서 빠지던 항목과 서열 일치율 계산도 고쳤어요. 처음 한 번은 1~2분 걸릴 수 있어요. Windows 게시자 미서명 베타입니다.",
   "installer": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.128/IEORA_Setup_0.128.exe",
-    "size": 238115043,
-    "sha256": "b236e54f9b04806ffa49bdea47800f316416e28a7e6c25f2045a6d007f416053",
-    "signature": "G4xAmtZotLk1v9GD0ZWuBDkACT5celImxHt6He6jPKuUD3lR1N+qTRxZPzFWPN0ajFFlCEj8ZWaxMphvgpAbBg=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.129/IEORA_Setup_0.129.exe",
+    "size": 238231981,
+    "sha256": "4d52a9329d54a9b920ec3e9b7907bd258b0ed8a82f37dbe3911a6576692dbf43",
+    "signature": "H5KU39VYHxM3j+d8P0qi8vrfxNB9wZ+ipePwRZaM8Lra6i+Rbu7plfecIv2DYoPCUV/YBTN4FCIZ5AovUoKNCg=="
   },
   "mac": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.128/IEORA_Mac_0.128_arm64.zip",
-    "size": 323115653,
-    "sha256": "44a79df35c3e2d6e5293901516662e56ad1256b174d6dee932ca67f4389672ce",
-    "signature": "vRaSYiyD31IcKYfIo+vK+hMsLarFyT4ntlkk4osRCuWXPMcVCbaydcm44wL3X9I3mzgE3QqijrfJALWNFe/wDg=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.129/IEORA_Mac_0.129_arm64.zip",
+    "size": 323234929,
+    "sha256": "c57f7e3519ce52f2a083d8dde07f4391d690545d155031ea19b065078736990f",
+    "signature": "ox3UCFm8WoHZB9ArG4Z9C0ZKL3jf01Sx+dzrpK6RQ3akhfjIDNoHTT6v43fEMnb3hfKnuh2QpevQeQkkCpDeCg=="
   }
 }
