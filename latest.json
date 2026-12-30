@@ -1,17 +1,17 @@
 {
-  "version": "0.129",
-  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.129/IEORA_Setup_0.129.exe",
-  "notes": "기록 저장과 자료 정리 때 AI는 읽기만 하고, 저장은 IEORA가 확인한 뒤에 해요. 취소해도 그 사이 내가 고친 파일은 남아요. 발표자료에서 빠지던 항목과 서열 일치율 계산도 고쳤어요. 처음 한 번은 1~2분 걸릴 수 있어요. Windows 게시자 미서명 베타입니다.",
+  "version": "0.131",
+  "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.131/IEORA_Setup_0.131.exe",
+  "notes": "학술 모식도의 곡선과 화살표 방향을 검사하고, 지원되는 그림을 PowerPoint에서 편집할 수 있어요. 제외한 폴더의 보호도 강화했습니다. Windows 게시자 서명과 Mac 공증이 없는 베타로 운영체제 경고가 뜰 수 있습니다.",
   "installer": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.129/IEORA_Setup_0.129.exe",
-    "size": 238231981,
-    "sha256": "4d52a9329d54a9b920ec3e9b7907bd258b0ed8a82f37dbe3911a6576692dbf43",
-    "signature": "H5KU39VYHxM3j+d8P0qi8vrfxNB9wZ+ipePwRZaM8Lra6i+Rbu7plfecIv2DYoPCUV/YBTN4FCIZ5AovUoKNCg=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.131/IEORA_Setup_0.131.exe",
+    "size": 238396225,
+    "sha256": "95bdda5618ffcf80f7519b4159f7ee12e7a049ed8048492fa0c861c3908edb81",
+    "signature": "Tl/3ghK/DuOwS9vSOfP65wprSDg3wSmOnXvRa4PPYQPytnQIVTRPpvID37PZEGRcUh5cg/ckZOeJ8XjaKe0rDg=="
   },
   "mac": {
-    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.129/IEORA_Mac_0.129_arm64.zip",
-    "size": 323234929,
-    "sha256": "c57f7e3519ce52f2a083d8dde07f4391d690545d155031ea19b065078736990f",
-    "signature": "ox3UCFm8WoHZB9ArG4Z9C0ZKL3jf01Sx+dzrpK6RQ3akhfjIDNoHTT6v43fEMnb3hfKnuh2QpevQeQkkCpDeCg=="
+    "url": "https://github.com/RIMWOO-0819/ieora-updates/releases/download/v0.131/IEORA_Mac_0.131_arm64.zip",
+    "size": 323423699,
+    "sha256": "5e0dba9376b7c380abf47fb872e561d4d47cfbe0a1367fcece2fe85db63d1e9d",
+    "signature": "ijYj4K3WdgPUthkf0Uy60a2LMRjUW6imQySswjpMAR/3DFjXr+bSPHpohBz/1mtd6SKkROc9/2Ih19iqJhtVBQ=="
   }
 }
